@@ -1,9 +1,9 @@
 {
-    "version": "9.2.8.3",
+    "version": "9.2.9.0",
     "homepage": "https://www.douyu.com/",
     "license": "Freeware",
-    "url": "https://sta-op.douyucdn.cn/dypc-client/pkg/Douyu_Live_PC_Client/20261211113137393/DouyuLive_9.2.8.3_Server_1.1.1.4.exe#/dl.7z",
-    "hash": "7bb64187ead04db11b44f68dd1d305e26e7509f2c3e84c43c952f79f27f052c0",
+    "url": "https://sta-op.douyucdn.cn/dypc-client/pkg/Douyu_Live_PC_Client/20261229154957353/DouyuLive_9.2.9.0_Server_1.1.1.4.exe#/dl.7z",
+    "hash": "a28b1bfd48b34b829621b5703568fd437973467ec295b36d8ae1ba16b2209bce",
     "extract_dir": "Client",
     "post_install": "Remove-Item \"$dir\\$version\\pctools\", \"$dir\\$version\\Update\" -Force -Recurse",
     "shortcuts": [
